@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 224" role="img" aria-labelledby="title desc">
+  <title id="title">Aymane Faouzi</title>
+  <desc id="desc">A violet and cyan wave with an animated welcome message.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#11152b"/>
+      <stop offset=".55" stop-color="#241950"/>
+      <stop offset="1" stop-color="#102f49"/>
+    </linearGradient>
+    <linearGradient id="wave">
+      <stop stop-color="#7355ed"/>
+      <stop offset="1" stop-color="#40e5f1"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#dce8ff" stroke-opacity=".10"/>
+    </pattern>
+    <clipPath id="panel"><rect width="900" height="224" rx="18"/></clipPath>
+    <clipPath id="reveal">
+      <rect class="reveal" x="52" y="117" width="252" height="32"/>
+    </clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { transform-origin: 52px 117px; animation: type 1.8s steps(20, end) both; }
+      .trace { animation: trace 2.8s ease-out both; }
+    }
+    @keyframes type { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  </style>
+  <g clip-path="url(#panel)">
+    <path d="M0 0H900V224H0Z" fill="url(#background)"/>
+    <path d="M0 0H900V224H0Z" fill="url(#grid)"/>
+    <path d="M0 188C164 224 275 191 433 163S669 192 900 94V224H0Z" fill="url(#wave)" opacity=".21"/>
+    <path d="M0 188C164 224 275 191 433 163S669 192 900 94" fill="none" stroke="#a3b6ff" stroke-opacity=".28" stroke-width="2"/>
+    <path class="trace" d="M0 188C164 224 275 191 433 163S669 192 900 94" fill="none" stroke="url(#wave)" stroke-width="3" pathLength="1" stroke-dasharray="1"/>
+    <text x="52" y="104" fill="#fff" font-family="system-ui, sans-serif" font-size="53" font-weight="700">Aymane Faouzi</text>
+    <text x="52" y="142" clip-path="url(#reveal)" fill="#77edf9" font-family="monospace" font-size="20">Welcome to my GitHub</text>
+  </g>
+</svg>
