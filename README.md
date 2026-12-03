@@ -1,21 +1,10 @@
-<div align="center">
-  <img src="./profile-banner.svg" alt="Aymane Faouzi — Full Stack Developer" width="900">
+<img src="./profile-banner.svg" alt="Aymane Faouzi, Full Stack Developer. Angular, Laravel, and React." width="900">
 
-  <h2>Full Stack Developer | Laravel · Angular · React</h2>
-
-  <p>Building web applications and exploring practical AI solutions.</p>
-
-  <a href="https://github.com/Aymane-Faouzi?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
-  <a href="https://github.com/Aymane-Faouzi#js-contribution-activity"><img src="https://img.shields.io/badge/GitHub%20Activity-4338CA?style=for-the-badge&logo=github&logoColor=white" alt="GitHub activity"></a>
-</div>
+[Repositories](https://github.com/Aymane-Faouzi?tab=repositories) · [GitHub activity](https://github.com/Aymane-Faouzi#js-contribution-activity)
 
 ## About me
 
-I'm a full stack developer with a background in software engineering and experience building web applications with Laravel and React. My interests include Angular, TypeScript, application architecture, and artificial intelligence.
-
-- **Web development:** Full stack applications, e-commerce, and administrative workflows.
-- **Applied AI:** Document analysis, OCR, local language models, and caching.
-- **Education:** Software engineering and full stack web development.
+I’m a full stack developer with a software engineering background. I’ve built web applications with Laravel and React, and I’m developing my skills in Angular and TypeScript. My applied AI work includes document analysis with OCR and local language models.
 
 ## Technical skills
 
@@ -77,11 +66,3 @@ Developed a Laravel application for managing public tenders, contracts, and admi
 - European Bachelor's degree in Information Systems — Software Engineering, ESRMI (2024)
 - Licence in Information Systems — Software Engineering, ESRMI (2023–2024)
 - Specialized Technician Diploma in Digital Development — Full Stack Web, OFPPT (2021–2023)
-
----
-
-<div align="center">
-  <strong>Thanks for visiting my profile.</strong>
-  <br>
-  <a href="https://github.com/Aymane-Faouzi?tab=repositories">Explore my work on GitHub</a>
-</div>

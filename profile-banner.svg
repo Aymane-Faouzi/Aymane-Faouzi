@@ -1,118 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="272" viewBox="0 0 900 272" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-labelledby="title description">
   <title id="title">Aymane Faouzi — Full Stack Developer</title>
-  <desc id="desc">A professional midnight-blue banner with a floating isometric software architecture, animated data connections, and Laravel, Angular, React and TypeScript.</desc>
+  <desc id="description">Angular, Laravel, and React beside a floating three-layer teal and brass prism.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#091321"/><stop offset=".55" stop-color="#101d32"/><stop offset="1" stop-color="#152843"/>
+    <clipPath id="frame"><rect width="900" height="280" rx="18"/></clipPath>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#0b1328"/>
+      <stop offset="1" stop-color="#0c1b2c"/>
     </linearGradient>
-    <radialGradient id="halo"><stop stop-color="#2dd4bf" stop-opacity=".18"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
-    <linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
-    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4ddbc9"/><stop offset="1" stop-color="#3957aa"/></linearGradient>
-    <linearGradient id="left" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d7c89"/><stop offset="1" stop-color="#12314e"/></linearGradient>
-    <linearGradient id="right" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#414e99"/><stop offset="1" stop-color="#222a50"/></linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#203752"/><stop offset="1" stop-color="#142039"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9cb5d7" stroke-opacity=".065"/></pattern>
-    <clipPath id="frame"><rect x="0" y="0" width="900" height="272" rx="18"/></clipPath>
+    <radialGradient id="halo" cx="79%" cy="47%" r="43%">
+      <stop stop-color="#1c7f7d" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#105454" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#02070d" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#02070d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#85afc6" stroke-opacity=".1"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop offset=".32" stop-color="#000"/>
+      <stop offset=".85" stop-color="#fff"/>
+      <stop offset="1" stop-color="#444"/>
+    </linearGradient>
+    <mask id="grid-mask"><rect width="900" height="280" fill="url(#grid-fade)"/></mask>
+    <linearGradient id="top" x2="95%" y2="85%">
+      <stop stop-color="#92ebdc"/>
+      <stop offset=".47" stop-color="#277b81"/>
+      <stop offset="1" stop-color="#122e48"/>
+    </linearGradient>
+    <linearGradient id="left" x2="0%" y2="100%">
+      <stop stop-color="#24747a"/>
+      <stop offset="1" stop-color="#13384d"/>
+    </linearGradient>
+    <linearGradient id="right" x2="85%" y2="100%">
+      <stop stop-color="#315a77"/>
+      <stop offset="1" stop-color="#132135"/>
+    </linearGradient>
+    <linearGradient id="brass" x2="75%" y2="100%">
+      <stop stop-color="#ffe0a3"/>
+      <stop offset=".53" stop-color="#dca169"/>
+      <stop offset="1" stop-color="#8e533d"/>
+    </linearGradient>
+    <linearGradient id="trace">
+      <stop stop-color="#73e2cf"/>
+      <stop offset="1" stop-color="#ffce94" stop-opacity="0"/>
+    </linearGradient>
+    <g id="plate" stroke-linejoin="round">
+      <path d="M609 111l97 49v24l-97-49z" fill="url(#left)" stroke="#4b989d" stroke-opacity=".65"/>
+      <path d="M706 160l102-56v24l-102 56z" fill="url(#right)" stroke="#5a889a" stroke-opacity=".62"/>
+      <path d="M609 111l102-56 97 49-102 56z" fill="url(#top)" stroke="#8be0d2" stroke-opacity=".76"/>
+      <path d="M706 160v23" stroke="#99d6d5" stroke-opacity=".6"/>
+    </g>
   </defs>
   <style>
-    .float,.card,.pulse,.signal,.orbit,.scan{animation:none}
     @media (prefers-reduced-motion: no-preference) {
-      .float{animation:float 6s ease-in-out infinite}
-      .card{animation:card 7s ease-in-out infinite}
-      .pulse{animation:pulse 3.6s ease-in-out infinite}
-      .signal{animation:signal 4s linear infinite}
-      .orbit{animation:orbit 15s linear infinite}
-      .scan{animation:scan 5s ease-in-out infinite}
+      .prism { animation: float 5s ease-in-out infinite; }
+      .middle { animation: float 5s .16s ease-in-out infinite; }
+      .base { animation: float 5s .32s ease-in-out infinite; }
+      .signal { animation: signal 5s linear infinite; }
+      .indicator { animation: glow 5s ease-in-out infinite; }
     }
-    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-    @keyframes card{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
-    @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
-    @keyframes signal{to{stroke-dashoffset:-80}}
-    @keyframes orbit{to{stroke-dashoffset:-120}}
-    @keyframes scan{0%,100%{opacity:.3}50%{opacity:.9}}
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes signal { to { stroke-dashoffset: -1; } }
+    @keyframes glow { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
   </style>
   <g clip-path="url(#frame)">
-    <rect width="900" height="272" fill="url(#bg)"/>
-    <rect x="480" width="420" height="272" fill="url(#grid)"/>
-    <ellipse cx="735" cy="130" rx="230" ry="160" fill="url(#halo)"/>
-    <path d="M550 0L900 202M608 0L900 169M900 25L516 247M900 81L575 269M900 138L676 267" fill="none" stroke="#8da8d4" stroke-opacity=".07"/>
-    <rect x="1" y="1" width="898" height="270" rx="17" fill="none" stroke="#506781" stroke-opacity=".5"/>
-    <path d="M45 38H95" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-    <text x="107" y="42" fill="#93a9c4" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.4">DEVELOPER PORTFOLIO</text>
-    <text x="43" y="106" fill="#f4f8fc" font-family="Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">Aymane Faouzi</text>
-    <text x="45" y="142" fill="#5eead4" font-family="Arial, sans-serif" font-size="23" font-weight="600">Full Stack Developer</text>
-    <text x="45" y="174" fill="#a5b7ce" font-family="Arial, sans-serif" font-size="15">Web applications &#8226; Software engineering &#8226; Applied AI</text>
-    <g font-family="Arial, sans-serif" font-size="12" font-weight="600">
-      <rect x="45" y="199" width="83" height="29" rx="7" fill="#ffffff" fill-opacity=".045" stroke="#f87171" stroke-opacity=".4"/>
-      <circle cx="57" cy="213.5" r="3" fill="#fb7185"/><text x="66" y="218" fill="#e5eaf3">Laravel</text>
-      <rect x="137" y="199" width="88" height="29" rx="7" fill="#ffffff" fill-opacity=".045" stroke="#c084fc" stroke-opacity=".4"/>
-      <circle cx="149" cy="213.5" r="3" fill="#c084fc"/><text x="158" y="218" fill="#e5eaf3">Angular</text>
-      <rect x="234" y="199" width="76" height="29" rx="7" fill="#ffffff" fill-opacity=".045" stroke="#67e8f9" stroke-opacity=".4"/>
-      <circle cx="246" cy="213.5" r="3" fill="#67e8f9"/><text x="255" y="218" fill="#e5eaf3">React</text>
-      <rect x="319" y="199" width="106" height="29" rx="7" fill="#ffffff" fill-opacity=".045" stroke="#60a5fa" stroke-opacity=".4"/>
-      <circle cx="331" cy="213.5" r="3" fill="#60a5fa"/><text x="340" y="218" fill="#e5eaf3">TypeScript</text>
+    <rect width="900" height="280" fill="url(#background)"/>
+    <rect width="900" height="280" fill="url(#halo)"/>
+    <rect width="900" height="280" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <ellipse cx="708" cy="228" rx="130" ry="29" fill="url(#shadow)"/>
+    <g transform="rotate(-13 708 151)" fill="none">
+      <ellipse cx="708" cy="151" rx="151" ry="78" stroke="#82c6cb" stroke-opacity=".2"/>
+      <ellipse class="signal" cx="708" cy="151" rx="151" ry="78" pathLength="1"
+        stroke="url(#trace)" stroke-width="2" stroke-linecap="round" stroke-dasharray=".15 .85"/>
     </g>
-    <path d="M45 247H425" stroke="#a2b7d1" stroke-opacity=".15"/>
-    <path d="M479 38V234" stroke="#9eb2cf" stroke-opacity=".14"/>
-    <!-- Isometric foundation and orbit -->
-    <ellipse cx="696" cy="219" rx="143" ry="34" fill="#020617" opacity=".27"/>
-    <path d="M556 198L698 121L839 198L698 266Z" fill="#12233b" stroke="#37506c" stroke-width="1"/>
-    <path d="M556 198V207L698 275L839 207V198L698 266Z" fill="#0b1729" stroke="#2f425b"/>
-    <path d="M590 198L698 140L805 198L698 250Z" fill="none" stroke="#54748f" stroke-opacity=".65"/>
-    <ellipse cx="698" cy="184" rx="133" ry="47" fill="none" stroke="#5eead4" stroke-opacity=".18"/>
-    <ellipse class="orbit" cx="698" cy="184" rx="133" ry="47" fill="none" stroke="#5eead4" stroke-opacity=".65" stroke-dasharray="5 25" stroke-width="1.5"/>
-    <!-- Data routes behind the modules -->
-    <path d="M545 111L594 111L635 136M777 127L818 103H854M732 206L782 233H850" stroke="#6789a8" stroke-opacity=".5" fill="none"/>
-    <path class="signal" d="M545 111L594 111L635 136M777 127L818 103H854M732 206L782 233H850" fill="none" stroke="#5eead4" stroke-width="2" stroke-dasharray="5 35" stroke-linecap="round"/>
-    <g fill="#5eead4" class="pulse"><circle cx="545" cy="111" r="3"/><circle cx="854" cy="103" r="3"/><circle cx="850" cy="233" r="3"/></g>
-    <!-- Floating three-dimensional stack -->
-    <g class="float">
-      <g stroke-linejoin="round">
-        <path d="M698 123L775 164L698 205L621 164Z" fill="#23596f" stroke="#568a9c"/>
-        <path d="M621 164L698 205V224L621 183Z" fill="url(#left)" stroke="#377b88"/>
-        <path d="M698 205L775 164V183L698 224Z" fill="url(#right)" stroke="#5367a1"/>
-        <path d="M634 172L690 202M706 202L762 172" stroke="#76dedc" stroke-opacity=".55" stroke-width="1.6"/>
-        <path d="M698 93L775 134L698 175L621 134Z" fill="#2e526d" stroke="#6a98ad"/>
-        <path d="M621 134L698 175V194L621 153Z" fill="url(#left)" stroke="#377b88"/>
-        <path d="M698 175L775 134V153L698 194Z" fill="url(#right)" stroke="#5367a1"/>
-        <path d="M634 142L690 172M706 172L762 142" stroke="#76dedc" stroke-opacity=".55" stroke-width="1.6"/>
-        <path d="M698 34L775 75L698 116L621 75Z" fill="url(#top)" stroke="#a3f4ee" stroke-opacity=".8"/>
-        <path d="M621 75L698 116V163L621 122Z" fill="url(#left)" stroke="#4fa2a9"/>
-        <path d="M698 116L775 75V122L698 163Z" fill="url(#right)" stroke="#6475bb"/>
-        <path d="M698 47L752 75L698 104L644 75Z" fill="#0e2e47" fill-opacity=".63" stroke="#b2f5ef" stroke-opacity=".65"/>
-        <path d="M681 70L670 76L681 82M715 70L726 76L715 82M703 65L693 87" stroke="#e6fffc" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M631 91L688 121M631 99L688 129" stroke="#9cf5ed" stroke-opacity=".25" stroke-width="1.5"/>
-        <path class="scan" d="M631 109L688 139" stroke="#83f6e4" stroke-width="2" stroke-linecap="round"/>
-        <path d="M709 123L764 94M709 132L764 103" stroke="#a5b4fc" stroke-opacity=".44" stroke-width="1.5"/>
-        <circle class="pulse" cx="714" cy="143" r="2.5" fill="#a5b4fc"/>
+    <g transform="translate(0 49)">
+      <g class="base">
+        <use href="#plate"/>
+        <path d="M623 130l72 36m24 1 71-39" fill="none" stroke="#8fd2cd" stroke-opacity=".35"/>
       </g>
     </g>
-    <!-- Glass-style code panel -->
-    <g transform="translate(520 49)">
-      <g class="card">
-        <rect x="3" y="5" width="108" height="61" rx="9" fill="#020817" opacity=".35"/>
-        <rect width="108" height="61" rx="9" fill="url(#glass)" stroke="#59758f"/>
-        <path d="M0 16H108" stroke="#59758f" stroke-opacity=".6"/>
-        <circle cx="10" cy="8" r="2" fill="#fda4af"/><circle cx="18" cy="8" r="2" fill="#fcd34d"/><circle cx="26" cy="8" r="2" fill="#5eead4"/>
-        <path d="M12 26H39M44 26H77M20 34H56M61 34H90M20 42H46M51 42H71M12 50H34" stroke-linecap="round" stroke-width="2" stroke="#8ca6c0"/>
-        <path d="M12 26H39M20 42H46" stroke="#5eead4" stroke-width="2" stroke-linecap="round"/>
-        <path d="M44 26H77M61 34H90" stroke="#a5b4fc" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(0 23)">
+      <g class="middle" stroke-linejoin="round">
+        <path d="M613 112l93 47v12l-93-47z" fill="url(#brass)" stroke="#ffcf8d" stroke-opacity=".66"/>
+        <path d="M706 159l98-54v12l-98 54z" fill="#92583f" stroke="#efb579" stroke-opacity=".64"/>
+        <path d="M613 112l98-54 93 47-98 54z" fill="url(#brass)" stroke="#ffdb9a" stroke-opacity=".72"/>
       </g>
     </g>
-    <!-- Database and AI nodes -->
-    <g transform="translate(797 147)">
-      <g class="card">
-        <rect x="3" y="5" width="54" height="52" rx="10" fill="#020817" opacity=".35"/>
-        <rect width="54" height="52" rx="10" fill="url(#glass)" stroke="#6179a0"/>
-        <path d="M15 16V34C15 40 39 40 39 34V16" fill="#1c4860" stroke="#80e5db" stroke-width="1.5"/>
-        <ellipse cx="27" cy="16" rx="12" ry="5" fill="#315d78" stroke="#80e5db" stroke-width="1.5"/>
-        <path d="M15 25C15 31 39 31 39 25" fill="none" stroke="#80e5db" stroke-width="1.3"/>
+    <g transform="translate(0 -12)">
+      <g class="prism">
+        <use href="#plate"/>
+        <path d="M635 111l75-41 71 35-75 41z" fill="#102d45" fill-opacity=".83" stroke="#9bded7" stroke-opacity=".68"/>
+        <path d="M655 111l55-30 51 25-55 30z" fill="none" stroke="#55999e" stroke-opacity=".55"/>
+        <path d="M697 104l-13 7 12 6m22-24-13 29m22-22 12 6-13 7" fill="none"
+          stroke="#b7f1e6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle class="indicator" cx="768" cy="138" r="2.5" fill="#ffdf9e"/>
+        <circle cx="780" cy="131.5" r="2" fill="#8fded0"/>
+        <circle cx="791" cy="125.5" r="2" fill="#8fded0" opacity=".65"/>
       </g>
     </g>
-    <g transform="translate(800 30)">
-      <rect width="54" height="43" rx="10" fill="url(#glass)" stroke="#6179a0"/>
-      <g fill="none" stroke="#a5b4fc" stroke-width="1.5"><path d="M16 14L27 8L38 14V28L27 34L16 28ZM16 14L27 21L38 14M27 21V34"/></g>
-      <circle class="pulse" cx="27" cy="21" r="3.3" fill="#5eead4"/>
+    <path d="M54 63h42" stroke="#80dfcc" stroke-width="3" stroke-linecap="round"/>
+    <g font-family="Segoe UI, system-ui, sans-serif">
+      <text x="51" y="135" fill="#f4f8fc" font-size="62" font-weight="700" letter-spacing="-1.8">Aymane Faouzi</text>
+      <text x="54" y="177" fill="#d9e9f4" font-size="28" font-weight="600">Full Stack Developer</text>
+      <text x="54" y="217" fill="#9bb6c9" font-size="24" font-weight="600"><tspan fill="#91e5d5">Angular</tspan><tspan> · Laravel · React</tspan></text>
     </g>
   </g>
+  <rect x=".5" y=".5" width="899" height="279" rx="17.5" fill="none" stroke="#638096" stroke-opacity=".55"/>
 </svg>
