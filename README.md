@@ -1,22 +1,27 @@
-<img src="./profile-banner.svg" alt="Aymane Faouzi, Full Stack Developer. Angular, Laravel, and React." width="900">
+<img src="./profile-banner.svg" alt="Aymane Faouzi, Web Developer. Laravel, React, and Angular." width="900">
 
-[Repositories](https://github.com/Aymane-Faouzi?tab=repositories) · [GitHub activity](https://github.com/Aymane-Faouzi#js-contribution-activity)
+[LinkedIn](https://www.linkedin.com/in/aymane-faouzi-769645282/) · [Repositories](https://github.com/Aymane-Faouzi?tab=repositories) · [GitHub activity](https://github.com/Aymane-Faouzi#js-contribution-activity)
 
 ## About me
 
-I’m a full stack developer with a software engineering background. I’ve built web applications with Laravel and React, and I’m developing my skills in Angular and TypeScript. My applied AI work includes document analysis with OCR and local language models.
+I’m a junior web developer based in Salé, Morocco, and a second-year computer systems engineering student at Groupe ISGA. I build web applications with Laravel, React, and JavaScript. As part of my studies, I’m learning Angular, Java EE (JEE), and Android app development. My applied AI work includes document analysis with OCR and local language models.
 
 ## Technical skills
 
 **Frontend**
 
-![Angular](https://img.shields.io/badge/Angular-0F172A?style=flat-square&logo=angular&logoColor=DD0031)
 ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![HTML5](https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css&logoColor=60A5FA)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-0F172A?style=flat-square&logo=bootstrap&logoColor=7952B3)
+
+**Currently learning**
+
+![Angular](https://img.shields.io/badge/Angular-0F172A?style=flat-square&logo=angular&logoColor=DD0031)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6)
+![Java EE](https://img.shields.io/badge/Java%20EE-0F172A?style=flat-square)
+![Android](https://img.shields.io/badge/Android-0F172A?style=flat-square&logo=android&logoColor=3DDC84)
 
 **Backend & databases**
 
@@ -49,7 +54,7 @@ Familiar with Docker and GitLab.
 
 ## Professional experience
 
-**AI Developer — Trésorerie Générale du Royaume**  
+**AI Development Intern — Trésorerie Générale du Royaume**  
 July – August 2025  
 Developed an AI assistant for public procurement document analysis.
 
@@ -63,6 +68,7 @@ Developed a Laravel application for managing public tenders, contracts, and admi
 
 ## Education
 
+- Computer Systems Engineering (in progress, year 2) — Groupe ISGA
 - European Bachelor's degree in Information Systems — Software Engineering, ESRMI (2024)
 - Licence in Information Systems — Software Engineering, ESRMI (2023–2024)
-- Specialized Technician Diploma in Digital Development — Full Stack Web, OFPPT (2021–2023)
+- Specialized Technician Diploma in Digital Development — Full Stack Web, Institut Spécialisé de Technologie Appliquée NTIC (OFPPT, 2021–2023)
